@@ -1,0 +1,31 @@
+No problem checking program. Exact checks on local examples; displayed decimal ratios are rounded.
+
+$ python3 -I -B submission/witness.py
+zeros, multiplicity (0, 1) pair 1 fixed 1
+zeros, multiplicity (0, 2) pair 2 fixed 2
+zeros, multiplicity (0, 3) pair 3 fixed 2
+zeros, multiplicity (1, 1) pair 1 fixed 1
+zeros, multiplicity (1, 2) pair 2 fixed 2
+zeros, multiplicity (2, 1) pair 2 fixed 2
+zeros, multiplicity (2, 2) pair 3 fixed 2
+zeros, multiplicity (3, 1) pair 3 fixed 2
+zeros, multiplicity (3, 2) pair 4 fixed 2
+origin fixed test, equivalent directions and unequal length controls passed
+3125 rational coordinate checks
+
+$ python3 -I -B submission/profiles.py
+(1, 1, 1) coefficient -1.0422792215240084
+h 1/1000 ratio -1.0422958099887427 relative error 1.5915566953445928e-05
+h 1/100000 ratio -1.0422792231828764 relative error 1.5915772720680723e-09
+h 1/10000000 ratio -1.0422792215241743 relative error 1.5915772741257586e-13
+(1, 3, 6) coefficient 0.20250303228192126
+h 1/1000 ratio 0.20250448380597985 relative error 7.16791270831514e-06
+h 1/100000 ratio 0.20250303242707504 relative error 7.167979507154077e-10
+h 1/10000000 ratio 0.20250303228193578 relative error 7.167979513833995e-14
+
+$ python3 -I -B submission/crosscheck.py check.py
+2002 unisolvent evaluation points, 8 center power sums
+degrees 2 2 rational determinant nonzero True mod 1009,1013,10007: 313 106 9411
+degrees 1 1 rational determinant nonzero True mod 1009,1013,10007: 0 777 9125
+second determinant -337581488887029856458341860147200/3079273
+degrees 5 4 rational determinant nonzero True mod 1009,1013,10007: 295 113 1291
